@@ -11,8 +11,8 @@
   },
   "dependencies": {
     "@monaco-editor/react": "^4.6.0",
-    "axios": "^1.6.2",
-    "next": "14.0.3",
+    "axios": "^1.13.5",
+    "next": "16.1.7",
     "react": "^18",
     "react-dom": "^18",
     "react-resizable-panels": "^0.0.61",
